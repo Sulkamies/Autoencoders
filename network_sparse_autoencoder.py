@@ -4,7 +4,7 @@ import torch
 # This script trains a MLP with one hidden layer in a self-supervised manner. The model is trained to predict the input itself. 
 # The goal for the model is to learn a sparse representation for the input data
 # The idea is that the sparse representation would be a better representation with respect to the classification task: to predict labels from the embeddings rather than the raw data.  
-# The loss function used is the MSE, and the regularizing term is the L1 activation sparsity term, which penalizes large activation values of the hidden layer (inducing sparsity of the representation).
+# The loss function used is the MSE, and the regularizing term is the L1 activation sparsity term, which penalizes activation values of the hidden layer (inducing sparsity of the representation).
 
 
 # defines the networks structure
