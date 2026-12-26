@@ -26,12 +26,12 @@ class Network:
             # Generate a random permutation of column indices
             permutation = torch.randperm(n, device=self.device)
 
-            # Slice contiguous mini-batches directly from the shuffled matrix
+            # Slice contiguous mini-batches from the shuffled matrix
             for k in range(0, n, mini_batch_size):
 
                 batch_indices = permutation[k : k + mini_batch_size]
 
-                # This extracts a (784, mini_batch_size) matrix natively
+                # extracts a (784, mini_batch_size) matrix 
                 mini_batch_X = X_train[:, batch_indices]
 
                 # Pass the matrix to update function
